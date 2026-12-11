@@ -92,7 +92,7 @@ helm-unittest: ## Run Helm chart unit tests.
 	helm unittest charts/crashloop-operator
 
 # renovate: datasource=github-releases depName=norwoodj/helm-docs
-HELM_DOCS_VERSION ?= 1.14.2
+HELM_DOCS_VERSION ?= 1.15.1
 # renovate: datasource=github-releases depName=losisin/helm-values-schema-json
 HELM_SCHEMA_VERSION ?= 2.6.1
 TOOL_OS = $(shell uname -s | tr '[:upper:]' '[:lower:]')
